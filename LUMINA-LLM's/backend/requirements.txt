@@ -1,0 +1,13 @@
+langchain 
+wikipedia 
+langchain-community 
+python-dotenv
+duckduckgo-search
+pydantic
+fastapi
+uvicorn
+google-generativeai
+Pillow
+numpy
+scikit-learn
+opencv-python
